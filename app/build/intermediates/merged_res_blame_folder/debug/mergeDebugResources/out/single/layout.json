@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-mergeDebugResources-38:\\layout\\fragment_calculator.xml",
+        "source": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-main-41:\\layout\\fragment_calculator.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-mergeDebugResources-38:/layout/fragment_calculator.xml",
+        "source": "com.nammamistri.app-main-41:/layout/fragment_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-mergeDebugResources-38:\\layout\\fragment_rates.xml",
+        "source": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-main-41:\\layout\\fragment_rates.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-mergeDebugResources-38:\\layout\\item_photo.xml",
+        "source": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-main-41:\\layout\\item_photo.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-mergeDebugResources-38:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-main-41:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-mergeDebugResources-38:\\layout\\fragment_photos.xml",
+        "source": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-main-41:\\layout\\fragment_photos.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-mergeDebugResources-38:\\layout\\fragment_labor.xml",
+        "source": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-main-41:\\layout\\fragment_labor.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-mergeDebugResources-38:\\layout\\item_worker.xml",
+        "source": "C:\\Users\\Sneha S\\.gradle\\daemon\\9.0.0\\com.nammamistri.app-main-41:\\layout\\item_worker.xml"
+    }
+]
